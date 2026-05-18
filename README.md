@@ -142,4 +142,4 @@ Ibrahim
 
 ## License
 
-This project is for academic purposes.
+This project was created for academic purposes.
