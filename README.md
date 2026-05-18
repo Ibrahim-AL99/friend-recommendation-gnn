@@ -136,7 +136,7 @@ jupyter notebook notebooks/friend_recommendation.ipynb
 
 ## Authors
 
-Ibrahim-AL99
+Ibrahim
 
 ---
 
