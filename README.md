@@ -136,7 +136,7 @@ jupyter notebook notebooks/friend_recommendation.ipynb
 
 ## Authors
 
-Group 1 — Alnajm, Coskunsu, Nguyen
+Ibrahim-AL99
 
 ---
 
